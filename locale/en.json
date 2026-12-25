@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill quick launcher",
+    "description": "Adds a draggable skill orb beside the conversation input. Open it to browse or search loaded skills, read Chinese usage notes, and insert a skill invocation into the current draft without sending it."
+  }
+}

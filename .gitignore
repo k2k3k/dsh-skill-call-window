@@ -1,0 +1,10 @@
+# 本地安装、打包和浏览器测试产生的临时文件
+_pack-tmp/
+node_modules/
+*.log
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
